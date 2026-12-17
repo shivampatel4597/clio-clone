@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-sans: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --lh-shell-navy: #07193d;
+    --lh-sidebar-navy: #0a1f4b;
+    --lh-canvas-ice: #e8effc;
+    --lh-border-ice: #cfddf7;
+    --lh-cobalt: #0e42b8;
+    --lh-cobalt-hover: #0a339e;
+    --lh-emerald: #059669;
+    --lh-today-surface: #eff6ff;
+    --lh-today-header: #dbeafe;
+    --lh-today-text: #0e42b8;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #e8effc;
+    color: #0f172a;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  code,
+  kbd,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
